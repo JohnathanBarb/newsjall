@@ -12,3 +12,6 @@ test:
 
 run:
 	uv run fastapi dev src/main.py
+
+typecheck:
+	uv run mypy .
