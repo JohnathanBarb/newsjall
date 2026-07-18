@@ -1,0 +1,23 @@
+Generic single-database configuration.
+
+
+
+# TODO: revisar isso
+
+```
+# Generate a new migration based on model changes
+alembic revision --autogenerate -m "Add users and posts tables"
+
+# Apply all pending migrations
+alembic upgrade head
+
+# Downgrade one migration
+alembic downgrade -1
+
+# View migration history
+alembic history --verbose
+
+# Show current revision
+alembic current
+
+```
